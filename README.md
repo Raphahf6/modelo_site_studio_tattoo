@@ -1,11 +1,30 @@
+# Site para Estudio de Tatuagem
 
-  # Site para Estúdio de Tatuagem
+Modelo de site institucional para estudios de tatuagem, com foco em apresentacao profissional, portfolio e conversao de visitantes em contatos.
 
-  This is a code bundle for Site para Estúdio de Tatuagem. The original project is available at https://www.figma.com/design/g3Jme5WaNwN7Da30iLF5bG/Site-para-Est%C3%BAdio-de-Tatuagem.
+## O que este projeto mostra
 
-  ## Running the code
+- Pagina institucional responsiva.
+- Estrutura visual adaptavel para negocios criativos.
+- Base React pronta para customizacao de marca, servicos e CTA.
+- Organizacao simples para entrega rapida de landing pages comerciais.
 
-  Run `npm i` to install the dependencies.
+## Stack
 
-  Run `npm run dev` to start the development server.
-  
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Radix UI
+- Lucide React
+
+## Como rodar
+
+```bash
+npm install
+npm run dev
+```
+
+## Contexto
+
+Este repositorio compoe a vitrine de projetos voltados a negocios locais, junto com sistemas mais completos como Wiver e Agendador/Horalis.
